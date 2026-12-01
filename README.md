@@ -57,5 +57,5 @@ norma comum for necessária, o `AGENTS.md` local aponta para o documento
 específico do DevTOLAS como referência externa.
 
 Integrações com ferramentas, skills e automações pertencem à aplicação
-operacional. Elas serão adicionadas apenas quando houver necessidade concreta e
-benefício demonstrável, sem se tornarem fundamentos da metodologia.
+operacional. Adotar novas integrações ou otimizar skills existentes exige
+necessidade concreta e benefício demonstrável.

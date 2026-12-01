@@ -28,6 +28,17 @@ Na versão atual, o Codex no VS Code é a principal aplicação operacional. As
 instruções específicas dessa aplicação devem permanecer separadas do núcleo
 conceitual sempre que a distinção for relevante.
 
+## Estratégia operacional Skill-First
+
+O agente principal é generalista e se especializa conforme a tarefa, acionando
+skills compartilhadas ou específicas do projeto segundo a classificação da
+[organização documental](documentacao.md#comum-e-específico). Cada skill deve
+poder cumprir seu procedimento de forma autônoma e ser combinada com outras
+quando a tarefa exigir. O padrão aberto Agent Skills é a base para a
+portabilidade. A delegação a subagentes só se justifica quando oferece vantagem
+operacional concreta, como revisão independente ou execução paralela de
+trabalhos separáveis.
+
 ## Camadas
 
 ### 1. Método comum
